@@ -1,0 +1,3 @@
+[submodule "thirdparty/stb/include/stb"]
+	path = thirdparty/stb/include/stb
+	url = https://github.com/nothings/stb
